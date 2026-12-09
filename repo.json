@@ -33,13 +33,14 @@
     "Author": "Sayuuryi",
     "Name": "Sawoo Plates",
     "InternalName": "SawooPlates",
-    "AssemblyVersion": "0.9.24.0",
-    "Description": "Adds a small menu bar to the Portrait Editor with preset codes, a preset library and finer camera controls.",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Keeps the portraits and Adventurer Plates you see, saves your own as presets with thumbnails and tags, and puts a portrait or plate design on your character. Reads and writes the portrait codes, plate style codes and JSON files of ffxivcharacrad.xyz, and makes pictures of your plate to post there. In the Portrait Editor it adds a menu bar with preset codes, finer camera, eye and head controls and an alignment grid.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Sayuuryi/SawooPlates",
     "Tags": [
       "portrait",
       "portrait editor",
+      "adventurer plate",
       "preset",
       "banner"
     ],
@@ -49,14 +50,14 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Sayuuryi/SawooPlates/main/SawooPlates/Assets/icon.png",
-    "Punchline": "A few extra tools for the Portrait Editor.",
+    "Punchline": "Portrait presets, Adventurer Plate designs and ffxivcharacrad.xyz codes.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Sayuuryi/SawooPlates/releases/download/v0.9.24.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Sayuuryi/SawooPlates/releases/download/v0.9.24.0/latest.zip",
-    "TestingAssemblyVersion": "0.9.25.0",
+    "DownloadLinkInstall": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.0.0/latest.zip",
+    "TestingAssemblyVersion": "1.0.0.0",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Sayuuryi/SawooPlates/releases/download/v0.9.25.0-testing/latest.zip",
-    "Changelog": "### Plate design\n- Use plate design picks each row in Edit Plate by itself and checks that the row shows it\n- The list next to Edit Plate marks picked rows, and says which ones to pick yourself and why\n- Invert Portrait Placement is set too",
-    "LastUpdate": 1795589806
+    "DownloadLinkTesting": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.0.0/latest.zip",
+    "Changelog": "First stable release.\n\n### Sharing (ffxivcharacrad.xyz)\n- Reads plate style codes (CCTC) as well as portrait codes (HTPS), the summary text the site copies, and the JSON files from the site\n- New Share page: what's on the clipboard with \"Apply clipboard portrait\", \"Use clipboard plate style\" and \"Save as preset\"; your own portrait and plate as codes or JSON; a folder for saved JSON files\n- The Paste button in the Portrait Editor takes any of these too\n- Share menu in Recent and Presets: copy the portrait code, plate style code or JSON, or save a JSON file\n- On an Adventurer Plate: \"Copy style\", and on your own plate \"Use clipboard style\" when a plate design is on the clipboard\n- JSON files have every value with its game name, the same layout the site reads\n- `/splates share` opens the Share page\n- Share has two tabs: Clipboard (what you copied, with the preview) and Export (your portrait, your plate, files)\n- Plate and portrait pictures with your character, transparent around the plate: copy them (Ctrl+V on ffxivcharacrad.xyz) or save them as PNG, from Recent, Presets, your open plate and your Portrait Editor\n- A code on the clipboard shows a preview on the Share page, like in Recent and Presets: the plate or portrait with its background, frame and accent, camera and lighting, and every part with whether you have it\n- \"Choose portrait parts...\" and \"Choose plate parts...\" take only the parts you pick, such as just the background\n\n### Look\n- New window layout: pages on a sidebar, cards, and what's on the clipboard at the bottom of the sidebar\n- 12 themes under Settings → Appearance; overlays on game windows use the theme's accent\n- New icon",
+    "LastUpdate": 1796859452
   }
 ]

@@ -33,7 +33,7 @@
     "Author": "Sayuuryi",
     "Name": "Sawoo Plates",
     "InternalName": "SawooPlates",
-    "AssemblyVersion": "1.0.2.0",
+    "AssemblyVersion": "1.0.3.0",
     "Description": "Keeps the portraits and Adventurer Plates you see, saves your own as presets with thumbnails and tags, and puts a portrait or plate design on your character. Reads and writes the portrait codes, plate style codes and JSON files of ffxivcharacrad.xyz, and makes pictures of your plate to post there. In the Portrait Editor it adds a menu bar with preset codes, finer camera, eye and head controls and an alignment grid.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Sayuuryi/SawooPlates",
@@ -52,12 +52,12 @@
     "IconUrl": "https://raw.githubusercontent.com/Sayuuryi/SawooPlates/main/SawooPlates/Assets/icon.png",
     "Punchline": "Portrait presets, Adventurer Plate designs and ffxivcharacrad.xyz codes.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.2.0/latest.zip",
-    "TestingAssemblyVersion": "1.0.2.0",
+    "DownloadLinkInstall": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.3.0/latest.zip",
+    "TestingAssemblyVersion": "1.0.3.0",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.2.0/latest.zip",
-    "Changelog": "### Plate codes\n- Plate style codes keep every decoration: parts after an empty slot (plate frame, accent...) were lost when reading a code\n- Copied plate style codes and JSON put each decoration in the slot of its type, so the site names them right\n- Two plates with the same parts in a different order count as the same design\n\n### Share\n- New Preview tab: your plate now next to the same plate with the code, large, with your character in it\n- Your plate and character are kept each time you open your own Adventurer Plate, for the preview\n- Clipboard tab: buttons in two aligned rows, Read again next to the other actions instead of on its own\n- The Clipboard tab lists the parts, camera and lighting; the picture moved to Preview\n\n### Look\n- Ivory theme is parchment instead of white, with darker text and accent\n- Gear and portrait settings: the sub-option lines up with the option above it, and the Glamourer note sits under the option it's about\n- Checkbox labels are centered on their box\n- Recent: the clear button at the bottom isn't cut off any more, and the count lines up with the sort box\n- Empty lists center their message in the space next to the list\n- Theme swatches: the accent dot lines up with the theme name",
-    "LastUpdate": 1796861404
+    "DownloadLinkTesting": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.3.0/latest.zip",
+    "Changelog": "### Portraits\n- Next to every Apply portrait button, a ▾ menu lists your gear sets: the portrait goes to the one you pick instead of only your current gear set (the one your Adventurer Plate shows)",
+    "LastUpdate": 1796870661
   }
 ]

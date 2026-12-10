@@ -33,7 +33,7 @@
     "Author": "Sayuuryi",
     "Name": "Sawoo Plates",
     "InternalName": "SawooPlates",
-    "AssemblyVersion": "1.0.5.0",
+    "AssemblyVersion": "1.0.6.0",
     "Description": "Keeps the portraits and Adventurer Plates you see, saves your own as presets with thumbnails and tags, and puts a portrait or plate design on your character. Reads and writes the portrait codes, plate style codes and JSON files of ffxivcharacrad.xyz, and makes pictures of your plate to post there. In the Portrait Editor it adds a menu bar with preset codes, finer camera, eye and head controls and an alignment grid.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Sayuuryi/SawooPlates",
@@ -52,12 +52,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Sayuuryi/SawooPlates/main/SawooPlates/Assets/icon.png",
     "Punchline": "Portrait presets, Adventurer Plate designs and ffxivcharacrad.xyz codes.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.5.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.5.0/latest.zip",
-    "TestingAssemblyVersion": "1.0.5.0",
+    "DownloadLinkInstall": "https://github.com/Sayuuryi/SawooPlates/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Sayuuryi/SawooPlates/releases/latest/download/latest.zip",
+    "TestingAssemblyVersion": "1.0.6.0",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Sayuuryi/SawooPlates/releases/download/v1.0.5.0/latest.zip",
-    "Changelog": "### Poses\n- A pose tied to a few jobs shows them next to its name (Recent, Presets, Share and the apply summary), and its tooltip says it needs a gear set of that job, since it shows that job's weapon\n\n### Applying portraits\n- A code with background, frame, accent or pose 0 (not in the code, common on ffxivcharacrad.xyz) leaves yours as it is; before, the frame and accent were set to \"None\", which the game refuses to save\n- The parts list and the apply summary show those parts as \"Not in this code\"\n- When the Portrait Editor doesn't open, a second way to open it is tried; after 4 seconds the Sawoo Plates window comes back with a message instead of staying hidden for 15\n- After applying, the editor is checked; if it put its saved portrait back while loading, the portrait is applied again (up to 3 times)\n- The \"Applied\" message shows only once the editor really has the portrait\n- Choose parts waits for the menu bar instead of applying everything, and says so when the Portrait Editor tools are off\n- Each step of applying is written to the Dalamud log",
-    "LastUpdate": 1796915413
+    "DownloadLinkTesting": "https://github.com/Sayuuryi/SawooPlates/releases/latest/download/latest.zip",
+    "Changelog": "### Applying portraits\n- After a new pose loads, the plugin checks that the animation didn't start over and applies again if it did; head and eye directions are checked too\n\n### Recent\n- One entry per player: a newer portrait replaces the older one\n- Players not seen for 7 days leave Recent; configurable from 1 to 30 days or never\n- Players are recognized by name and world when a portrait screen doesn't give the content id\n- A party or MVP portrait keeps the plate design last seen for that player"
   }
 ]
